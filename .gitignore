@@ -6,4 +6,6 @@ __pycache__/
 *.jsonl
 court-listener/api_opinions/damages_data.json
 
-court-listener/api_opinions/**
+court-listener/api_opinions/**.env
+*.key
+*.token

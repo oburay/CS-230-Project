@@ -1,0 +1,945 @@
+[
+  {
+    "fetch_timestamp": "2025-11-11T03:14:09.789670",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/7101364/baker-ex-rel-mandatory-punitive-damages-class-v-hazelwood/",
+      "attorney": "John F. Daum, O’Melveny & Myers, LLP, Los Angeles, California, for appellant Exxon Corporation., David M. Heilbron (briefed), McCutchen, Doyle, Brown & Enersen, LLP, San Francisco, California, for appellant Exxon Shipping Company., Thomas M. Russo (briefed), Chalos & Brown, P.C., New York, New York, for appellant Joseph Hazelwood., David C. Tarshes (briefed), David W. Oesting, Stephen M. Rummage, Davis, Wright, Tremaine, LLP, Anchorage, Alaska, for the appellees., Brian B. O’Neill (argued), Faegre & Benson, Minneapolis, Minnesota, James vanR. Springer, Dickstein Shapiro Morin & Oshinsky LLP, Washington, DC, for the appellees.",
+      "caseName": "Baker ex rel. Mandatory Punitive Damages Class v. Hazelwood",
+      "caseNameFull": "In re: the EXXON VALDEZ, Grant Baker, as representatives of the Mandatory Punitive Damages Class v. Joseph Hazelwood, and Exxon Corporation Exxon Shipping Company, In re: the Exxon Valdez, Grant Baker, as representatives of the Mandatory Punitive Damages Class v. Exxon Corporation Exxon Shipping Company, and Joseph Hazelwood, Daniel R. Calhoun Bradford J. Chisholm David P. Clarke Thomas S. McAllister Phillip G. McCrudden Michael J. McClenaghan Guy Piercey Hugh Wisner Grant C. Baker Larry L. Dooley Kim J. Ewers John W. Herschleb Kent Herschleb David B. Horne Michael J. Owecke Gerald E. Thorne George A. Gordaoff Old Harbor Native Corporation Timberline, Inc. Barbara Brown John Foges Jamie L. Halladay Charles McMahon Jennifer Briggs Terri Mast Mark T. Coles Fred Galicano Mike Hollerbeke Kathy Bryan Vincent Libed Art Huddleston Robert Love Roxane Villaueva Marcelo Rombaoa Scott Hulbert Brian Gillis Frank Michael Carlson Elenor McMullen Native Village of Larsen Bay Native Village of Chenega Bay v. Exxon Corporation Exxon Shipping Company Joseph Hazelwood",
+      "citation": [
+        "270 F.3d 1215",
+        "2001 Cal. Daily Op. Serv. 9528",
+        "154 Oil & Gas Rep. 1",
+        "2001 Daily Journal DAR 11915",
+        "32 Envtl. L. Rep. (Envtl. Law Inst.) 20320",
+        "2002 A.M.C. 1",
+        "2001 U.S. App. LEXIS 24029"
+      ],
+      "citeCount": 0,
+      "cluster_id": 7101364,
+      "court": "Court of Appeals for the Ninth Circuit",
+      "court_citation_string": "9th Cir.",
+      "court_id": "ca9",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2001-11-07",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Nos. 97-35191 to 97-35193 and 97-35235",
+      "docket_id": 64089714,
+      "judge": "Browning, Kleinfeld, Schroeder",
+      "lexisCite": "2001 Cal. Daily Op. Serv. 9528",
+      "meta": {
+        "timestamp": "2024-06-22T12:37:47.277611Z",
+        "date_created": "2022-07-24T03:53:44.280014Z",
+        "score": {
+          "bm25": 202.33768
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            6679,
+            72143,
+            86749,
+            93475,
+            98958,
+            101179,
+            106041,
+            106209,
+            106390,
+            107317,
+            108764,
+            109091,
+            110067,
+            110468,
+            110546,
+            110676,
+            110825,
+            111000,
+            111719,
+            112393,
+            112503,
+            112557,
+            112900,
+            112930,
+            117862,
+            117989,
+            118026,
+            118313,
+            118424,
+            199180,
+            233058,
+            283787,
+            292031,
+            393055,
+            393268,
+            406712,
+            411240,
+            433397,
+            451952,
+            455820,
+            484901,
+            525664,
+            554941,
+            585271,
+            660274,
+            665976,
+            670796,
+            675204,
+            676444,
+            677122,
+            677429,
+            699276,
+            708161,
+            726585,
+            729816,
+            732382,
+            744679,
+            744857,
+            766186,
+            766294,
+            767799,
+            769127,
+            772038,
+            1124484,
+            1166828,
+            1379743,
+            1402640,
+            1403012,
+            1406103,
+            1432170,
+            1432372,
+            1446417,
+            1520437,
+            2262240,
+            2491608,
+            2552631,
+            2609795,
+            3608329,
+            5463621,
+            6928676,
+            6937406,
+            6943698,
+            6944370,
+            6945092,
+            6952460,
+            6982796,
+            6985267,
+            6985579,
+            8373751,
+            8757170,
+            8933907,
+            8950084,
+            8999204,
+            9033784,
+            9418331,
+            9428452,
+            9433294,
+            9434070,
+            9460911,
+            9483546
+          ],
+          "download_url": null,
+          "id": 7007101,
+          "joined_by_ids": [],
+          "local_path": null,
+          "meta": {
+            "timestamp": "2025-10-23T09:55:51.720721Z",
+            "date_created": "2022-07-24T03:53:44.314113Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "",
+          "snippet": "\nKLEINFELD, Circuit Judge:\nThis is an appeal of a $5 billion punitive damages award arising out of the Exxon Valdez oil spill. This is not a case about befouling the environment. This is a case about commercial fishing. The jury was specifically instructed that it could not award damages for environmental harm. The reason is that under a stipulation with the United States and Alaska, Exxon had already been punished f",
+          "type": "lead-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        7007101
+      ],
+      "source": "U",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:10.845117",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/2155850/in-re-dalkon-shield-punitive-damages-litigation/",
+      "attorney": "Murray J. Janus, Stephen W. Bricker, Bremner, Baber & Janus, Richmond, Va., for plaintiffs., Alexander H. Slaughter, J. Waller Harrison, Barbara Ann Williams, McGuire, Woods & Battle, Richmond, Va., James Dabney Miller, King & Spalding, Washington, D.C., Griffin B. Bell, King & Spalding, Atlanta, Ga., William R. Cogar, Mays, Valentine, Davenport & Moore, Richmond, Va., for defendants.",
+      "caseName": "In Re Dalkon Shield Punitive Damages Litigation",
+      "caseNameFull": "In Re DALKON SHIELD PUNITIVE DAMAGES LITIGATION",
+      "citation": [
+        "613 F. Supp. 1112",
+        "2 Fed. R. Serv. 3d 668",
+        "1985 U.S. Dist. LEXIS 17681"
+      ],
+      "citeCount": 6,
+      "cluster_id": 2155850,
+      "court": "District Court, E.D. Virginia",
+      "court_citation_string": "E.D. Va.",
+      "court_id": "vaed",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "1985-07-22",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "Civ. A. 84-0484-R",
+      "docket_id": 2025962,
+      "judge": "Merhige",
+      "lexisCite": "1985 U.S. Dist. LEXIS 17681",
+      "meta": {
+        "timestamp": "2024-06-21T09:20:18.746738Z",
+        "date_created": "2014-10-30T21:20:16.396600Z",
+        "score": {
+          "bm25": 148.22849
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": 2223,
+          "cites": [
+            109964,
+            343637
+          ],
+          "download_url": null,
+          "id": 2155850,
+          "joined_by_ids": [],
+          "local_path": null,
+          "meta": {
+            "timestamp": "2025-10-24T17:46:31.284115Z",
+            "date_created": "2013-10-30T08:29:02.744040Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "8a10ca60fc2d7a079d8149b27956a831635c2117",
+          "snippet": "\n613 F.Supp. 1112 (1985)\nIn re DALKON SHIELD PUNITIVE DAMAGES LITIGATION.\nCiv. A. No. 84-0484-R.\nUnited States District Court, E.D. Virginia, Richmond Division.\nJuly 22, 1985.\n*1113 Murray J. Janus, Stephen W. Bricker, Bremner, Baber & Janus, Richmond, Va., for plaintiffs.\nAlexander H. Slaughter, J. Waller Harrison, Barbara Ann",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        2155850
+      ],
+      "source": "LU",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:11.901519",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/7931571/in-re-the-award-of-damages-to-rapp-for-condemnation-of-land-on-county-road/",
+      "attorney": "Christopher Daniel Karpan, Douglas County Courthouse, Alexandria, MN, (for appellant Douglas County)., Michael J. Dolan, Alexandria, MN, (for respondent).",
+      "caseName": "In re the Award of Damages to Rapp for Condemnation of Land on County Road 61",
+      "caseNameFull": "In re the Award of Damages to Dennis RAPP for Condemnation of Land on County Road 61",
+      "citation": [
+        "621 N.W.2d 781",
+        "2001 Minn. App. LEXIS 40"
+      ],
+      "citeCount": 0,
+      "cluster_id": 7931571,
+      "court": "Court of Appeals of Minnesota",
+      "court_citation_string": "Minn. Ct. App.",
+      "court_id": "minnctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2001-01-16",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "No. C4-00-1124",
+      "docket_id": 65026509,
+      "judge": "Crippen, Peterson, Toussaint",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-06-22T16:22:25.473412Z",
+        "date_created": "2022-09-08T21:32:41.971083Z",
+        "score": {
+          "bm25": 147.21239
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [],
+          "download_url": null,
+          "id": 7881893,
+          "joined_by_ids": [],
+          "local_path": null,
+          "meta": {
+            "timestamp": "2025-10-27T00:08:54.021551Z",
+            "date_created": "2022-09-08T21:32:41.984313Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "",
+          "snippet": "\nOPINION\nTOUSSAINT, Chief Judge.\nDouglas County is appealing from an entry of summary judgment, holding Minn. Stat. §§ 163.11-12 (1998) unconstitutional, and ordering the county to recondemn land owned by respondent Dennis Rapp under Minn.Stat. eh. 117 (1998). Because (1) the United States Constitution guarantees to property owners a right to judicial review of the public purpose of a taking; (2) the Minne",
+          "type": "lead-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        7881893
+      ],
+      "source": "U",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:12.993079",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/4342579/seventh-amendment-restrictions-on-the-assessment-of-punitive-damages/",
+      "attorney": "",
+      "caseName": "Seventh Amendment Restrictions on the Assessment of Punitive Damages",
+      "caseNameFull": "",
+      "citation": [],
+      "citeCount": 0,
+      "cluster_id": 4342579,
+      "court": "Department of Justice Office of Legal Counsel",
+      "court_citation_string": "OLC",
+      "court_id": "olc",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "1989-09-29",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": null,
+      "docket_id": 4575362,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2025-09-03T16:23:56.968134Z",
+        "date_created": "2017-01-27T22:43:08.726377Z",
+        "score": {
+          "bm25": 135.94446
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            522190,
+            528405,
+            1440865,
+            8971210,
+            9430943
+          ],
+          "download_url": "https://www.justice.gov/sites/default/files/olc/opinions/1989/09/31/op-olc-v013-p0307_0.pdf",
+          "id": 4119840,
+          "joined_by_ids": [],
+          "local_path": "pdf/1989/09/29/seventh_amendment_restrictions_on_the_assessment_of_punitive_damages.pdf",
+          "meta": {
+            "timestamp": "2025-10-25T14:12:08.083419Z",
+            "date_created": "2017-01-27T22:43:08.733796Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "0249d10f4fd82a4d65bcaf36f67f6fdc41696cca",
+          "snippet": "             Seventh Amendment Restrictions on the\n                Assessment of Punitive Damages\n\nThe Seventh Amendment does not prohibit federal legislation mandating that a judge assess\n  the amount o f punitive damages after a jury determines liability in a products liability\n  case.\n\n                                                                                       September 29, 1989\n\n    M em oran dum O         p in io n f o r t h e   A   c t in g   A s s is t a n t A t t o r n e y G e",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        4119840
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:14.088195",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/772038/in-re-the-exxon-valdez-grant-baker-as-representatives-of-the-mandatory/",
+      "attorney": "John F. Daum, O’Melveny & Myers, Los Angeles, California, for the defendants-appellants., Brian B. O’Neill, Faegre & Benson, Minneapolis, Minnesota; David W. Oest-ing, Davis Wright Tremaine, Anchorage, Alaska, for the plaintiffs-appellees.",
+      "caseName": "In Re: The Exxon Valdez Grant Baker, as Representatives of the Mandatory Punitive Damages Class v. Exxon Corporation Exxon Shipping Company",
+      "caseNameFull": "In Re: THE EXXON VALDEZ. Grant Baker, Et Al., as Representatives of the Mandatory Punitive Damages Class, Plaintiffs-Appellees, v. Exxon Corporation; Exxon Shipping Company, Defendants-Appellants",
+      "citation": [
+        "239 F.3d 985",
+        "2001 A.M.C. 957",
+        "2001 Cal. Daily Op. Serv. 1161",
+        "31 Envtl. L. Rep. (Envtl. Law Inst.) 20433",
+        "2001 Daily Journal DAR 1507",
+        "2001 U.S. App. LEXIS 1803",
+        "2000 WL 33156289"
+      ],
+      "citeCount": 13,
+      "cluster_id": 772038,
+      "court": "Court of Appeals for the Ninth Circuit",
+      "court_citation_string": "9th Cir.",
+      "court_id": "ca9",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2001-02-08",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "99-35898",
+      "docket_id": 658668,
+      "judge": "Browning, Schroeder, Kleinfeld",
+      "lexisCite": "2001 Cal. Daily Op. Serv. 1161",
+      "meta": {
+        "timestamp": "2024-12-05T19:52:40.669253Z",
+        "date_created": "2015-10-14T00:09:16.133494Z",
+        "score": {
+          "bm25": 128.69617
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            111981,
+            415461,
+            469435,
+            512442,
+            528877,
+            717517,
+            770781
+          ],
+          "download_url": "http://bulk.resource.org/courts.gov/c/F3/239/239.F3d.985.99-35898.html",
+          "id": 772038,
+          "joined_by_ids": [],
+          "local_path": null,
+          "meta": {
+            "timestamp": "2025-07-09T00:05:22.714005Z",
+            "date_created": "2012-04-18T11:00:08Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "2d436b85e8d03e73c5009a8a2f45cbd59e43d38a",
+          "snippet": "\n\n\n  SCHROEDER, Circuit Judge:\n \n\n  This is another appeal arising out of the verdict and judgment of five billion dollars in punitive damages against Exxon Corporation following the disastrous 1989 Exxon Valdez oil spill into Prince William Sound, Alaska. As in an earlier appeal, we here consider whether some of the plaintiffs who settled with Exxon before certification of the mandatory ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        772038
+      ],
+      "source": "RU",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": ""
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:15.186087",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/10032190/chappell-v-webb/",
+      "attorney": "",
+      "caseName": "Chappell v. Webb",
+      "caseNameFull": "",
+      "citation": [],
+      "citeCount": 0,
+      "cluster_id": 10032190,
+      "court": "Court of Appeals of North Carolina",
+      "court_citation_string": "N.C. Ct. App.",
+      "court_id": "ncctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2024-08-06",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "24-23",
+      "docket_id": 69017366,
+      "judge": "",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-08-06T12:04:13.004928Z",
+        "date_created": "2024-08-06T12:04:12.964574Z",
+        "score": {
+          "bm25": 124.858376
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            1207863,
+            1216470,
+            1229825,
+            1233070,
+            1238011,
+            1253839,
+            1312667,
+            1315958,
+            1355914,
+            1375865,
+            1380855,
+            2677926,
+            4204366,
+            4207701,
+            4353455,
+            8900946
+          ],
+          "download_url": "http://appellate.nccourts.org/opinions/?c=2&pdf=43592",
+          "id": 10498791,
+          "joined_by_ids": [],
+          "local_path": "pdf/2024/08/06/chappell_v._webb.pdf",
+          "meta": {
+            "timestamp": "2025-10-27T17:47:41.103839Z",
+            "date_created": "2024-08-06T12:04:12.966399Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "fc7290b757bcd5548c9aa3228a7b1e62fd85ec7f",
+          "snippet": "              IN THE COURT OF APPEALS OF NORTH CAROLINA\n\n                                    No. COA24-23\n\n                                 Filed 6 August 2024\n\nFranklin County, No. 21 CVS 470\n\nSANDRA CHAPPELL, ADMINISTRATOR OF THE ESTATE OF SUSAN RENEE\nCHAPPELL (deceased), Plaintiff,\n\n             v.\n\nSHEMARO DEANN WEBB and LADOROTHY BREANNA FOREMAN, Defendants.\n\n\n      Appeal by defendants from judgment entered 28 April 2023 by Judge Cynthia\n\nK. Sturges in Franklin County Superior Court. Heard",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        10498791
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": "drunk driving, wrongful death lawsuit, judgment notwithstanding the verdict (JNOV), motion for new trial, negligent entrustment, compensatory damages, punitive damages"
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:16.293509",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/9405849/paldino-v-johnson/",
+      "attorney": "",
+      "caseName": "Paldino v. Johnson",
+      "caseNameFull": "",
+      "citation": [
+        "2023 Ohio 1947"
+      ],
+      "citeCount": 1,
+      "cluster_id": 9405849,
+      "court": "Ohio Court of Appeals",
+      "court_citation_string": "Ohio Ct. App.",
+      "court_id": "ohioctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2023-06-12",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "2022-T-0116",
+      "docket_id": 67494021,
+      "judge": "Lynch",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-06-23T01:07:59.296168Z",
+        "date_created": "2023-06-12T19:09:41.825960Z",
+        "score": {
+          "bm25": 124.40841
+        }
+      },
+      "neutralCite": "2023 Ohio 1947",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": null,
+          "cites": [
+            3689013,
+            4262403,
+            4663259,
+            8213394,
+            8482129
+          ],
+          "download_url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/11/2023/2023-Ohio-1947.pdf",
+          "id": 9401325,
+          "joined_by_ids": [],
+          "local_path": "pdf/2023/06/12/paldino_v._johnson.pdf",
+          "meta": {
+            "timestamp": "2025-10-27T05:54:11.748364Z",
+            "date_created": "2023-06-12T19:09:41.832142Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "49e81cf2a5dea02b246c23538bcff287d29e5d31",
+          "snippet": "[Cite as Paldino v. Johnson, 2023-Ohio-1947.]\n\n\n\n                 IN THE COURT OF APPEALS OF OHIO\n                           ELEVENTH APPELLATE DISTRICT\n                                TRUMBULL COUNTY\n\nMATTHEW PALDINO,                                       CASE NO. 2022-T-0116\n\n                 Plaintiff-Appellant,\n                                                       Civil Appeal from the\n        - vs -                                         Court of Common Pleas\n\nROBERT L. JOHNSON, et al.,\n ",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        9401325
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": "CIVIL - legal malpractice compensatory damages attorney fees reasonableness punitive damages malice"
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:17.387049",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/4688677/doerschuk-v-klg-mobile-intensive-co-llc/",
+      "attorney": "",
+      "caseName": "Doerschuk v. KLG Mobile Intensive Co., L.L.C.",
+      "caseNameFull": "",
+      "citation": [
+        "2019 Ohio 5248"
+      ],
+      "citeCount": 0,
+      "cluster_id": 4688677,
+      "court": "Ohio Court of Appeals",
+      "court_citation_string": "Ohio Ct. App.",
+      "court_id": "ohioctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2019-12-12",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "18 CO 0041",
+      "docket_id": 16608246,
+      "judge": "Donofrio",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-06-22T01:56:19.136984Z",
+        "date_created": "2019-12-19T18:11:18.801747Z",
+        "score": {
+          "bm25": 114.43748
+        }
+      },
+      "neutralCite": "2019 Ohio 5248",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": 8079,
+          "cites": [
+            2700540
+          ],
+          "download_url": "http://www.supremecourt.ohio.gov/rod/docs/pdf/7/2019/2019-Ohio-5248.pdf",
+          "id": 4465930,
+          "joined_by_ids": [],
+          "local_path": "pdf/2019/12/12/doerschuk_v._klg_mobile_intensive_co._l.l.c..pdf",
+          "meta": {
+            "timestamp": "2025-10-25T18:11:50.262184Z",
+            "date_created": "2019-12-19T18:11:18.820849Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "edd1df8fceffbebf81b6af9ca36f76b1f2c6dc88",
+          "snippet": "[Cite as Doerschuk v. KLG Mobile Intensive Co., L.L.C., 2019-Ohio-5248.]\n\n\n\n\n             IN THE COURT OF APPEALS OF OHIO\n                            SEVENTH APPELLATE DISTRICT\n                               COLUMBIANA COUNTY\n\n                             MATTHEW J. DOERSCHUK DBA\n                                  KLG AMBULANCE,\n\n                                         Plaintiff-Appellant,\n\n                                                    v.\n\n                           KLG MOBILE INTENSIVE CO",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        4465930
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": "compensatory damages punitive damages attorney's fees awarded as an element of compensatory damages bench trial manifest weight of the evidence."
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:18.437351",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/6450393/commercial-painting-company-inc-v-the-weitz-company-llc/",
+      "attorney": "",
+      "caseName": "Commercial Painting Company INC. v. The Weitz Company LLC",
+      "caseNameFull": "",
+      "citation": [],
+      "citeCount": 0,
+      "cluster_id": 6450393,
+      "court": "Court of Appeals of Tennessee",
+      "court_citation_string": "Tenn. Ct. App.",
+      "court_id": "tennctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2022-03-11",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "W2019-02089-COA-R3-CV",
+      "docket_id": 63153342,
+      "judge": "Presiding Judge J. Steven Stafford",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-06-22T09:42:41.447404Z",
+        "date_created": "2022-03-11T21:11:02.736902Z",
+        "score": {
+          "bm25": 114.37701
+        }
+      },
+      "neutralCite": "",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": 8279,
+          "cites": [
+            110929,
+            111693,
+            118430,
+            322948,
+            358671,
+            777249,
+            790542,
+            867287,
+            1044032,
+            1050702,
+            1054353,
+            1057564,
+            1057635,
+            1057660,
+            1060696,
+            1061021,
+            1061028,
+            1263343,
+            1352544,
+            1485200,
+            1498587,
+            1524096,
+            1577367,
+            1589656,
+            1608413,
+            1648772,
+            1649096,
+            1664025,
+            1671673,
+            1676071,
+            1743146,
+            1755072,
+            1774520,
+            1783881,
+            1793868,
+            1851642,
+            2007673,
+            2107848,
+            2169219,
+            2170502,
+            2189030,
+            2206110,
+            2216275,
+            2358919,
+            2371560,
+            2372386,
+            2372597,
+            2376976,
+            2396168,
+            2406041,
+            2410401,
+            2411849,
+            2412935,
+            2418900,
+            2431875,
+            2444162,
+            2448603,
+            2450933,
+            2460914,
+            2463878,
+            2466921,
+            2567499,
+            2567582,
+            2623151,
+            2627618,
+            5076810,
+            5083727,
+            5100770,
+            5283370,
+            5286019
+          ],
+          "download_url": "https://www.tncourts.gov/sites/default/files/commercialpaintingopn1.pdf",
+          "id": 6322504,
+          "joined_by_ids": [],
+          "local_path": "pdf/2022/03/11/commercial_painting_company_inc._v._the_weitz_company_llc.pdf",
+          "meta": {
+            "timestamp": "2025-10-23T06:26:48.843076Z",
+            "date_created": "2022-03-11T21:11:02.754039Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "cfca564c189e31590fc9d6279aa7537ee7ab52c8",
+          "snippet": "                                                                                          03/11/2022\n               IN THE COURT OF APPEALS OF TENNESSEE\n                            AT JACKSON\n                               February 16, 2021 Session\n\nCOMMERCIAL PAINTING COMPANY INC. v. THE WEITZ COMPANY\n                     LLC ET AL.\n\n                 Appeal from the Chancery Court for Shelby County\n                  No. CH-06-1573 JoeDae L. Jenkins, Chancellor\n                      ____________",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        6322504
+      ],
+      "source": "C",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": "This is the third appeal arising from a commercial construction project. Most recently, the case went to trial before a jury, which awarded the plaintiff subcontractor $1,729,122.46 in compensatory damages under four separate theories and $3,900,000.00 in punitive damages. The trial court further awarded the plaintiff pre- and post-judgment interest and attorney's fees and costs. We conclude the economic loss rule is applicable to construction contracts negotiated between sophisticated commercial entities and that fraud is not an exception under the particular circumstances of this case. Because punitive damages and interest are not authorized under the parties' agreement, those damages are reversed. The compensatory damages of $1,729,122.46 awarded for breach of contract are affirmed. The award of attorney's fees incurred at trial are vacated for a determination of the attorney's fees incurred in obtaining the compensatory damages award. No attorney's fees are awarded on appeal. We therefore reverse in part, affirm in part, and vacate in part."
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  },
+  {
+    "fetch_timestamp": "2025-11-11T03:14:19.527778",
+    "opinion_search_result": {
+      "absolute_url": "/opinion/4496982/rieger-v-giant-eagle-inc/",
+      "attorney": "\n  Roger H. Williams, Christina N. Williams, Williams, Moliterno & Scully Co., L.P.A., 2 Summit Park Drive-Suite 235, Cleveland, Ohio 44131, Scott D. Livingston, Marcus & Shapira, L.L.P., One Oxford Centre, 301 Grant Street-35th Floor, Pittsburgh, Pennsylvania 15219-6401, ATTORNEYS FOR APPELLANT.\n , \n  John J. Wargo, Jr., Thomas M. Wilson, Wargo and Wargo Co., L.P.A., 30 Park Drive, Berea, Ohio 44017, ATTORNEYS FOR APPELLEE.\n ",
+      "caseName": "Rieger v. Giant Eagle, Inc.",
+      "caseNameFull": "Barbara RIEGER, Plaintiff-Appellee v. GIANT EAGLE, INC., Defendant-Appellant",
+      "citation": [
+        "2018 Ohio 1837",
+        "103 N.E.3d 851"
+      ],
+      "citeCount": 2,
+      "cluster_id": 4496982,
+      "court": "Ohio Court of Appeals",
+      "court_citation_string": "Ohio Ct. App.",
+      "court_id": "ohioctapp",
+      "court_jurisdiction": null,
+      "dateArgued": null,
+      "dateFiled": "2018-05-10",
+      "dateReargued": null,
+      "dateReargumentDenied": null,
+      "docketNumber": "105714",
+      "docket_id": 6596010,
+      "judge": "Kilbane, Celebrezze, Jones",
+      "lexisCite": "",
+      "meta": {
+        "timestamp": "2024-06-22T01:01:18.642866Z",
+        "date_created": "2018-05-10T20:45:13.792576Z",
+        "score": {
+          "bm25": 113.7251
+        }
+      },
+      "neutralCite": "2018 Ohio 1837",
+      "non_participating_judge_ids": [],
+      "opinions": [
+        {
+          "author_id": 8109,
+          "cites": [
+            112324,
+            118026,
+            127910,
+            2689948,
+            2831619,
+            3203095,
+            3783226,
+            4107058
+          ],
+          "download_url": "http://www.supremecourt.ohio.gov/rod/docs/pdf/8/2018/2018-Ohio-1837.pdf",
+          "id": 4274235,
+          "joined_by_ids": [],
+          "local_path": "pdf/2018/05/10/rieger_v._giant_eagle_inc..pdf",
+          "meta": {
+            "timestamp": "2025-10-25T15:58:31.145955Z",
+            "date_created": "2018-05-10T20:45:13.802203Z"
+          },
+          "ordering_key": null,
+          "per_curiam": false,
+          "sha1": "8328aaf1133abeba7a7ad771738385a26102c2be",
+          "snippet": "\n\n\n  MARY EILEEN KILBANE, P.J.:\n \n\n  {¶ 1} Defendant-appellant, Giant Eagle, Inc. (\"Giant Eagle\"), appeals from the trial court's order entering the jury verdict in favor of plaintiff-appellee, Barbara Rieger (\"Rieger\"), and awarding Rieger $121,000 in compensatory damages and $1,198,000 in punitive damages. For the reasons set forth below, we affirm the compensatory damages award and modify the",
+          "type": "combined-opinion"
+        }
+      ],
+      "panel_ids": [],
+      "panel_names": [],
+      "posture": "",
+      "procedural_history": "",
+      "scdb_id": "",
+      "sibling_ids": [
+        4274235
+      ],
+      "source": "CU",
+      "status": "Published",
+      "suitNature": "",
+      "syllabus": "Directed verdict Civ.R. 50 de novo negligence negligent entrustment punitive damages R.C. 2315.21 punitive damages cap unconstitutional as applied Gore Factors reprehensibility excessive admissibility of evidence. Compensatory damages award affirmed, punitive damages award reversed and remanded to trial court with instructions to enter award twice the compensatory damages amount. Trial court did not err when it denied defendant's motion for directed verdict with respect to negligence, negligent entrustment, and punitive damages. The $1,198,000 punitive damages award was unconstitutionally excessive under the Gore factors. There was no evidence of reprehensibility by the defendant. Therefore, the punitive damages award should be capped at $242,000 or twice the compensatory damages award. The trial court's admissions of post-incident accidents was harmless error. The admission of prior similar incidents was not an abuse of discretion."
+    },
+    "opinion_detail": null,
+    "cluster_detail": null,
+    "docket_detail": null,
+    "docket_entries": [],
+    "documents": []
+  }
+]
