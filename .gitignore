@@ -9,3 +9,7 @@ court-listener/api_opinions/damages_data.json
 court-listener/api_opinions/**.env
 *.key
 *.token
+
+
+*.env
+**.env
