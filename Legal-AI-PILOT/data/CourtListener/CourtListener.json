@@ -1,0 +1,33 @@
+{
+  "CourtListener_version_update_date": "2025/01/11",
+  "contents": {
+    "procedural_error": {
+      "title": "Procedural Error",
+      "text": "Cases where the decision was reversed, vacated, or remanded due to procedural errors in lower court proceedings"
+    },
+    "liability_affirmed": {
+      "title": "Liability Affirmed",
+      "text": "Cases where the liability was affirmed or granted, upholding the lower court's decision"
+    },
+    "no_liability": {
+      "title": "No Liability",
+      "text": "Cases where liability was dismissed or denied"
+    },
+    "punitive_damages": {
+      "title": "Punitive Damages",
+      "text": "Cases involving punitive damages awarded to punish the defendant and deter similar conduct"
+    },
+    "compensatory_damages": {
+      "title": "Compensatory Damages",
+      "text": "Cases involving compensatory damages awarded to compensate the plaintiff for actual losses"
+    },
+    "statutory_violation": {
+      "title": "Statutory Violation",
+      "text": "Cases involving violations of specific statutory provisions with prescribed damages"
+    },
+    "unspecified": {
+      "title": "Unspecified",
+      "text": "Cases where the specific violation category could not be determined"
+    }
+  }
+}

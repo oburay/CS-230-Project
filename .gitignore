@@ -1,0 +1,9 @@
+**/__pycache__
+__pycache__/
+**/__pycache__/
+
+*.pt
+*.jsonl
+court-listener/api_opinions/damages_data.json
+
+court-listener/api_opinions/**
